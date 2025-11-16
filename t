@@ -1,0 +1,1 @@
+make a website with ui as betterchattt.netlify.app with image send funtion voice call but make it use a server or warning make it global uses code for join public server BUT MAKEM IT GLOBAL AROUND THE WORLD and end room for room owner make the website have cool hover aniamtions and glow and DEPLOY AND thats it
